@@ -22,7 +22,6 @@ A full-stack **MERN** web application for college students and hostel residents 
 12. [Testing](#testing)
 13. [Known Limitations & Future Improvements](#known-limitations--future-improvements)
 14. [AI Development Experience (Code0)](#ai-development-experience-code0)
-15. [Demo Link](#demo-link)
 
 ---
 
@@ -571,7 +570,4 @@ Each entry records: the prompt, Code0's actual response, my accept/reject decisi
 
 **Full log:** [`docs/code0-log.md`](docs/code0-log.md) — includes all prompts, responses, decisions, and manual test results.
 
-## Demo Link
-
-**Live demo:** 
 
